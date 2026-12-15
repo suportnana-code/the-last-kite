@@ -4,7 +4,7 @@
 
 A boy flies the last kite his father ever made over the rice paddies of an Indonesian village. Pull the string to climb, let it out to drift, run against the wind, and fly into glowing memories of Dad, one afternoon at a time, until the final sunset.
 
-▶️ **Play:** https://yasagajelas-sudo.github.io/the-last-kite/
+▶️ **Play:** [https://yasagajelas-sudo.github.io/the-last-kite/](https://suportnana-code.github.io/the-last-kite/)
 
 Made for the **Meshy Z-Axis Awards — Gaming track**.
 
